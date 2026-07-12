@@ -1,0 +1,7 @@
+# Configuración local de Obsidian (opcional versionar)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+# Archivos del sistema
+.DS_Store
+Thumbs.db
