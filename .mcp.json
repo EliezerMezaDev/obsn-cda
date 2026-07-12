@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "obsidian": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "obsidian-mcp",
+        "C:\\Users\\PC\\Desktop\\files\\obsidian\\CdA"
+      ],
+      "env": {}
+    }
+  }
+}

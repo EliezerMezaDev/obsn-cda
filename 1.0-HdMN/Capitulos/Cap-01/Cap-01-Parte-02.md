@@ -13,7 +13,7 @@ tags: [parte, L1-HdMN]
 ---
 
 > [!nav] Navegación
-> Capítulo: [[Cap-01]] · Libro: [[_MOC-1.0-HdMN]]
+> Capítulo: [[Cap-01]]
 > ← [[Cap-01-Parte-01]]
 
 # Cap. 1 · Parte 2

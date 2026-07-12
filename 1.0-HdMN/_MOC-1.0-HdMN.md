@@ -23,7 +23,7 @@ tags: [moc, L1-HdMN]
 - 
 
 ## Enlaces cruzados
-- Fichas generales → [[_MOC-Personajes]] · Tiempo → [[_Calendario-y-Tiempo]]
+- Tiempo → [[_Calendario-y-Tiempo]]
 
 ## Pendientes
 > [!todo] Crear capítulos y fichas de personaje del libro.

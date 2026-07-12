@@ -1,0 +1,51 @@
+{
+  "collapse-filter": false,
+  "search": "-path:\"00-Meta/\"",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": false,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "[\"tipo\":\"contexto\"]",
+      "color": {
+        "a": 1,
+        "rgb": 11032055
+      }
+    },
+    {
+      "query": "[\"tipo\":\"personaje-general\"] or [\"tipo\":\"personaje-libro\"]",
+      "color": {
+        "a": 1,
+        "rgb": 15381256
+      }
+    },
+    {
+      "query": "[\"tipo\":\"capitulo\"] or [\"tipo\":\"capitulo-parte\"]",
+      "color": {
+        "a": 1,
+        "rgb": 2278750
+      }
+    },
+    {
+      "query": "[\"tipo\":\"moc\"]",
+      "color": {
+        "a": 1,
+        "rgb": 3552822
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": true,
+  "textFadeMultiplier": 0.3,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.21875,
+  "repelStrength": 12.0833333333333,
+  "linkStrength": 1,
+  "linkDistance": 150,
+  "scale": 0.7132754626224377,
+  "close": false
+}

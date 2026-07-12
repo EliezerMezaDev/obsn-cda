@@ -14,7 +14,7 @@ tags: [parte, L1-HdMN]
 ---
 
 > [!nav] Navegación
-> Capítulo: [[Cap-XX]] · Libro: [[_MOC-1.0-HdMN]]
+> Capítulo: [[Cap-XX]]
 > ← [[Cap-XX-Parte-YY]] · [[Cap-XX-Parte-YY]] →
 
 # Cap. {capitulo} · Parte {parte}

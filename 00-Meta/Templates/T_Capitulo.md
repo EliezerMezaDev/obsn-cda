@@ -9,7 +9,7 @@ tags: [capitulo, L1-HdMN]
 ---
 
 > [!nav] Navegación
-> Libro: [[_MOC-1.0-HdMN]] · Índice: [[_Indice-Capitulos]]
+> Índice: [[_Indice-Capitulos]]
 > ← [[Cap-XX]] · [[Cap-XX]] →
 > [!todo] Rellenar navegación: capítulo anterior y siguiente
 

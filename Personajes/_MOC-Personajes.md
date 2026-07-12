@@ -23,8 +23,5 @@ tags: [moc, personaje]
 *(agrupación alternativa; opcional)*
 - 
 
-## Enlaces cruzados
-- Fichas por libro → [[_MOC-1.0-HdMN]]
-
 ## Pendientes
 > [!todo] Crear la carpeta y ficha de cada personaje conforme aparezcan.
