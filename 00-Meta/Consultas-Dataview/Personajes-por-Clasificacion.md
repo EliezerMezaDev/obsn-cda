@@ -7,7 +7,7 @@ tags: [dataview, personaje]
 # Personajes por Clasificación del Alma
 
 > [!info] Vistas de los usuarios del Alma según las tres clasificaciones.
-> Pega el bloque que quieras en [[_MOC-Personajes]].
+> Pega el bloque que quieras en _MOC-Personajes.
 
 ## Todos los personajes despiertos, por color y rango
 ```dataview
@@ -21,7 +21,7 @@ SORT rango_alma DESC
 ```dataview
 TABLE rango_alma AS "Rango", faccion AS "Facción"
 FROM #personaje
-WHERE estado_alma = "sintiente" AND color_alma = "azul"
+WHERE estado_alma = "Sintiente" AND color_alma = "Azul"
 SORT rango_alma DESC
 ```
 

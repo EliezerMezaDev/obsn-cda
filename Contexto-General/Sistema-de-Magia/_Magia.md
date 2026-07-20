@@ -5,7 +5,7 @@ modulo: magia
 libro: saga
 nombre: "El Alma (Sistema de Magia)"
 estado: borrador
-tags: [moc, magia, alma]
+tags: [magia]
 ---
 
 > [!nav] Navegación
@@ -39,9 +39,6 @@ riesgos definidos. Ver [[Triangulo-del-Ser]] y [[Los-Tres-Estados]].
 
 ## Límites transversales
 - [[_Costes-y-Riesgos]] — adicción, daño, locura
-
-## Enlaces cruzados
-- Criaturas del Alma → [[_Zoologia]] · Velos en el mapa → [[_Geografia]]
 
 ## Pendientes
 > [!todo] Rellenar las notas de Fundamentos y Clasificaciones; crear poderes.

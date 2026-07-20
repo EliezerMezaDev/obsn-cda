@@ -6,37 +6,20 @@ aliases: []
 status: ACTIVO         # ACTIVO | INACTIVO | DESAPARECIDO | MUERTO
 rol:                   # Protagonista | Coprotagonista | Apoyo | Menor | Secundario | Antagonista | Villano
 relevancia:            # P1 | S2 | T3 | R4  (peso en pantalla, P1 mayor -> R4 menor)
-faccion: ""
+faccion: ""            # faccion
 raza: ""
+estatus_social: ""
+ubicacion_base: ""     # lugar
+portrait: ""           # ![[assets/personajes/{nombre_base}.png]]
+resumen: ""            # una frase corta
 # --- Clasificaciones del Alma (ver Sistema-de-Magia) ---
-estado_alma:           # no-despierto | despertado | sintiente
-color_alma:            # rojo | amarillo | azul | verde | blanco | negro | (vacío si no ha despertado)
-rango_alma:            # C | B | A | S | SS | SSS
+estado_alma:           # No-despierto | Despertado | Sintiente
+color_alma:            # Roja | Amarilla | Azul | Verde | Blanca | Negra | (vacío si no ha despertado)
+rango_alma:            # D | C | B | A | S | SS | SSS
 tags: [personaje]
 ---
 
-> [!nav] Navegación
-> General · Fichas por libro: [[{nombre_base}-L1-HdMN]] · (L2, L3 pendientes)
-> Índice: [[_MOC-Personajes]]
-
 # {nombre_base}
-
-**Portrait:** ![[assets/{nombre_base}.png]]
-> [!todo] Rellenar: guardar imagen en /assets
-
-- **Aliases / títulos / apodos:** 
-- **Status:** 
-- **Rol:** 
-- **Relevancia:** 
-- **Facción / afiliación:** [[]]
-- **Estatus social:** 
-- **Origen / raza:** [[]]
-- **Ubicación base:** [[]]
-
-## Resumen clave
-> [!todo] Rellenar
-
----
 
 ## Psicología
 *(nivel general; se profundiza en la ficha de cada libro)*
@@ -75,16 +58,14 @@ tags: [personaje]
 - **Señas particulares** (cicatrices, marcas, tatuajes): 
 
 ## El Alma
-*(clasificaciones del personaje; datos estables aquí, evolución por libro en la ficha -LN)*
-- **Estado:** no-despierto | despertado | sintiente → [[Despertados-y-Sintientes]]
-- **Color del alma:** [[Colores-del-Alma]]
-- **Rango (social):** [[Rangos-C-a-SSS]]
-- **Poderes / habilidades** (→ Sistema de Magia): [[]]
-- **Relación con la ensoñación:** [[Hierba-Ensoñacion]]
-- **Contratos activos** (si aplica): [[]]
+*(los valores estado/color/rango de ESTE personaje están en las Properties; aquí
+solo navegación a los conceptos y lo que no cabe en frontmatter)*
+- **Clasificaciones:** Despertados-y-Sintientes · Colores-del-Alma · Rangos-C-a-SSS
+- **Poderes / habilidades** (→ Sistema de Magia): 
+- **Contratos activos** (si aplica): 
 
 ## Ficha general
-- **Lugar de nacimiento:** [[]]
+- **Lugar de nacimiento:** 
 - **Trasfondo familiar:** 
 - **Línea temporal personal:**
   - 
@@ -94,18 +75,19 @@ tags: [personaje]
 - 
 
 ## Relaciones
-*(nivel general; los cambios por libro van en la ficha -LN)*
+*(nivel general; los cambios por libro van en la ficha -LN. La facción/afiliación
+va en la cabecera, no aquí.)*
 
 | Tipo de relación | Relación con | Descripción |
 |---|---|---|
-|  | [[]] |  |
+|  |  |  |
 
 ## Contratos
 *(concepto de la saga; nivel general)*
 
 **Contrato 1**
-- **Nombre (espíritu/entidad):** [[]]
-- **Raza:** [[]]
+- **Nombre (espíritu/entidad):** 
+- **Raza:** 
 - **Tipo de contrato:** 
 - **Vínculo** (qué obtiene cada parte): 
 - **Coste / precio:** 
@@ -120,10 +102,14 @@ tags: [personaje]
 - **Nombre:** 
 - **Tipo:** 
 - **Habilidades:** 
-- **Origen / procedencia:** [[]]
+- **Origen / procedencia:** 
 - **Restricciones / coste de uso:** 
 - **Estado:** 
 - **Historia:** 
 
 ## Notas de continuidad
 > [!warning] Consistencia: 
+
+## Galería
+![[assets/personajes/{nombre_base}.png]]
+> [!todo] Rellenar: guardar imágenes en /assets/personajes

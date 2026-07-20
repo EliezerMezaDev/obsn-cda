@@ -12,11 +12,8 @@ orden: 10
 ambito: mundial
 relevancia_saga: central
 estado: blank
-tags: [contexto, historia]
+tags: [historia]
 ---
-
-> [!nav] Navegación
-> Módulo: [[_Historia]] · Contexto: [[Contexto-General]] · Tiempo: [[_Calendario-y-Tiempo]]
 
 # Gran-Guerra
 
@@ -28,7 +25,7 @@ tags: [contexto, historia]
 - **Sistema:** pre-guerra → A.E.
 - **Fecha conceptual** (respecto a La Llegada): 
 - **Ámbito:** mundial
-- **Lugar** (→ Geografía): [[Gran-Sur]]
+- **Lugar** (→ Geografía): Gran-Sur
 - **Relevancia en la saga:** central
 
 ## Resumen
@@ -37,23 +34,23 @@ tags: [contexto, historia]
 ## Contexto previo
 - **Situación antes del evento:** 
 - **Causas / detonantes:** 
-- **Eventos que lo preceden** (→ Historia): [[]]
+- **Eventos que lo preceden** (→ Historia): 
 
 ## Desarrollo
 - 
 
 ## Actores implicados
-- **Facciones / naciones / agencias** (→ Política): [[Imperio-de-Terranova]] · [[Confederacion-del-Norte-del-Sur]]
-- **Personajes clave** (→ Personajes): [[]]
-- **Criaturas o entes involucrados** (→ Zoología): [[]]
+- **Facciones / naciones / agencias** (→ Política): Imperio-de-Terranova · Confederacion-del-Norte-del-Sur
+- **Personajes clave** (→ Personajes): 
+- **Criaturas o entes involucrados** (→ Zoología): 
 
 ## Vínculo con el Alma
-> [!todo] Rellenar solo si aplica → [[_Magia]]
+> [!todo] Rellenar solo si aplica
 
 ## Consecuencias
 - **Cambios inmediatos:** 
 - **Consecuencias a largo plazo:** 
-- **Eventos que desencadena** (→ Historia): [[Tratado-de-Constantinopla]]
+- **Eventos que desencadena** (→ Historia): Tratado-de-Constantinopla
 - **Estado del mundo tras el evento:** 
 
 ## Legado y memoria
@@ -65,7 +62,7 @@ tags: [contexto, historia]
 - 
 
 ## Apariciones en la saga
-- [[Cap-02-Parte-01]]
+- Cap-02-Parte-01
 
 ## Notas de continuidad
 > [!warning] Consistencia: 

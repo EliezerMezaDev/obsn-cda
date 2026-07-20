@@ -5,11 +5,8 @@ subtipo: otro
 libro: saga
 nombre: "Costes y Riesgos del Alma"
 estado: blank
-tags: [contexto, magia, alma, costes]
+tags: [magia]
 ---
-
-> [!nav] Navegación
-> Módulo: [[_Magia]]
 
 # Costes y Riesgos del Alma
 
@@ -21,7 +18,7 @@ tags: [contexto, magia, alma, costes]
 > [!todo] Rellenar: coste físico, mental y anímico del uso del Alma.
 
 ## La adicción a la ensoñación
-> [!todo] Rellenar → [[Hierba-Ensoñacion]]
+> [!todo] Rellenar → Hierba-Ensoñacion
 
 ## Daño (físico y anímico)
 > [!todo] Rellenar
@@ -30,7 +27,7 @@ tags: [contexto, magia, alma, costes]
 > [!todo] Rellenar: riesgos de sobreexposición al reino onírico.
 
 ## Umbral y descontrol
-> [!todo] Rellenar: riesgos de los Despertados sin control → [[Despertados-y-Sintientes]]
+> [!todo] Rellenar: riesgos de los Despertados sin control → Despertados-y-Sintientes
 
 ## Notas de continuidad
 > [!warning] Consistencia: 

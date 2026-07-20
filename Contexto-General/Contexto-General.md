@@ -4,7 +4,7 @@ alcance: tematico
 libro: saga
 nombre: "Contexto General"
 estado: borrador
-tags: [moc, contexto]
+tags: [moc]
 ---
 
 # Contexto General

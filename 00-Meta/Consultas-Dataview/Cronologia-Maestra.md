@@ -7,7 +7,7 @@ tags: [dataview, historia]
 # Cronología Maestra
 
 > [!info] Todos los eventos del módulo Historia, ordenados por el campo `orden`.
-> Pega este bloque en [[_Historia]] o donde quieras la vista.
+> Pega este bloque en _Historia o donde quieras la vista.
 
 ```dataview
 TABLE

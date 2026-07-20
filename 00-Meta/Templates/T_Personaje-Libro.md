@@ -2,7 +2,7 @@
 tipo: personaje-libro
 libro: L1-HdMN
 nombre_base: ""        # mismo valor que en la ficha general, ej. "Aldric"
-personaje_general: "[[{nombre_base}-General]]"
+personaje_general: "{nombre_base}-General"
 status_en_libro:       # estado del personaje al CERRAR este libro
 rol_en_libro: ""       # su función DENTRO de este libro (puede diferir de la general)
 # --- Clasificaciones del Alma en ESTE libro (pueden evolucionar) ---
@@ -11,9 +11,6 @@ color_alma:            # rojo | amarillo | azul | verde | blanco | negro
 rango_alma:            # C | B | A | S | SS | SSS
 tags: [personaje, L1-HdMN]
 ---
-
-> [!nav] Navegación
-> Ficha general: [[{nombre_base}-General]] · Libro: [[_MOC-1.0-HdMN]]
 
 # {nombre_base} — Libro 1 (HdMN)
 
@@ -37,11 +34,11 @@ se heredan de la ficha general por enlace; no duplicar.)*
 *(si su estado/color/rango cambia durante este libro)*
 - **Cómo empieza:** 
 - **Cómo termina:** 
-- **Poderes que gana/desarrolla:** [[]]
+- **Poderes que gana/desarrolla:** 
 
 ## Apariciones
 *(capítulos y partes donde aparece; enlazar)*
-- [[Cap-01-Parte-01]] — 
+- Cap-01-Parte-01 — 
 
 ## Eventos del personaje en el libro
 *(cronológico; enlazar a la parte de capítulo)*
@@ -51,10 +48,10 @@ se heredan de la ficha general por enlace; no duplicar.)*
 
 | Relación con | Cómo empieza | Cómo termina |
 |---|---|---|
-| [[]] |  |  |
+|  |  |  |
 
 ## Contratos (evolución en el libro)
-- **Contrato:** [[]] — **qué gana/pierde/transforma aquí:** 
+- **Contrato:**  — **qué gana/pierde/transforma aquí:** 
 
 ## Armas (evolución en el libro)
 - **Arma:** — **qué gana/pierde/transforma aquí:** 

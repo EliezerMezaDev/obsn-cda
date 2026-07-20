@@ -5,7 +5,7 @@ modulo: historia
 libro: saga
 nombre: "Historia"
 estado: borrador
-tags: [moc, historia]
+tags: [historia]
 ---
 
 > [!nav] Navegación
@@ -34,9 +34,6 @@ en [[Cronologia-Maestra]].)*
 - 
 ### Eventos
 - [[Gran-Guerra]] · [[Tratado-de-Constantinopla]] · [[La-Llegada]] *(blanks de ejemplo)*
-
-## Enlaces cruzados
-- Sistema de tiempo → [[_Calendario-y-Tiempo]] · Actores → [[_Politica]]
 
 ## Pendientes
 > [!todo] Notas por crear: Gran Guerra, Tratado de Constantinopla, La Llegada.

@@ -6,15 +6,12 @@ nombre: "Confederacion-del-Norte-del-Sur"
 aliases: []
 tipo_entidad: union-supranacional
 nivel: supranacional
-entidad_padre: "[[]]"
-nacion_origen: "[[]]"
+entidad_padre: ""
+nacion_origen: ""
 relevancia_saga: central
 estado: blank
-tags: [contexto, politica]
+tags: [politica]
 ---
-
-> [!nav] Navegación
-> Módulo: [[_Politica]] · Contexto: [[Contexto-General]]
 
 # Confederacion-del-Norte-del-Sur
 
@@ -23,8 +20,8 @@ tags: [contexto, politica]
 
 - **Tipo de entidad:** unión supranacional
 - **Nivel:** supranacional
-- **Pertenece a / depende de:** [[]]
-- **Territorio** (dónde está → Geografía): [[Gran-Sur]]
+- **Pertenece a / depende de:** 
+- **Territorio** (dónde está → Geografía): Gran-Sur
 - **Relevancia en la saga:** central
 
 ## Resumen
@@ -34,10 +31,10 @@ tags: [contexto, politica]
 - **Forma de organización:** 
 - **Órgano de decisión** (ej. congreso confederal, consejo, cúpula): 
 - **Grado de autonomía interna:** 
-- **Liderazgo actual** (→ Personajes): [[]]
+- **Liderazgo actual** (→ Personajes): 
 
 ## Subdivisiones
-- [[]]
+- 
 
 ## Territorio e influencia
 - **Territorio nominal / fronteras:** 
@@ -47,21 +44,21 @@ tags: [contexto, politica]
 ## Relaciones
 | Con | Tipo de relación | Estado actual | Notas |
 |---|---|---|---|
-| [[Ojo-de-Terranova]] | infiltrado / doble-juego | encubierta | ver [[Confederacion-del-Norte-del-Sur-x-Ojo-de-Terranova]] |
+| Ojo-de-Terranova | infiltrado / doble-juego | encubierta | ver Confederacion-del-Norte-del-Sur-x-Ojo-de-Terranova |
 
 ## Historia y trasfondo
-- **Origen / fundación** (→ Historia): [[La-Llegada]]
-- **Eventos clave:** [[]]
+- **Origen / fundación** (→ Historia): La-Llegada
+- **Eventos clave:** 
 
 ## Cultura y sociedad
 - **Pueblos / identidad:** 
 - **Ideología o valores:** 
 
 ## Personajes vinculados
-- *(miembros, líderes, agentes)* → [[Aldric-General]]
+- *(miembros, líderes, agentes)* → 
 
 ## Apariciones en la saga
-- *(capítulos/partes donde aparece)* → [[]]
+- *(capítulos/partes donde aparece)* → 
 
 ## Notas de continuidad
 > [!warning] Consistencia: 

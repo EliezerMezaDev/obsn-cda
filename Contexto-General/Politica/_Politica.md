@@ -5,7 +5,7 @@ modulo: politica
 libro: saga
 nombre: "Política"
 estado: borrador
-tags: [moc, politica]
+tags: [politica]
 ---
 
 > [!nav] Navegación
@@ -27,13 +27,13 @@ tags: [moc, politica]
 - 
 ### Facciones secretas (las 6)
 - 
+### Facciones / organizaciones (sin clasificar todavía)
+- [[Caballeros]]
+- [[Clan-Azure]]
 ### Organismos de inteligencia
 - 
 ### Relaciones encubiertas
 - *(ver carpeta Relaciones/; solo las densas tienen nota propia)*
-
-## Enlaces cruzados
-- Territorios → [[_Geografia]] · Fundación → [[_Historia]] · Poder del Alma → [[_Magia]]
 
 ## Pendientes
 > [!todo] Notas por crear: Confederación del Norte del Sur, las 6 facciones.

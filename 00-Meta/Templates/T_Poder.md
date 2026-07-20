@@ -12,9 +12,6 @@ estado: blank
 tags: [contexto, magia, alma, poder]
 ---
 
-> [!nav] Navegación
-> Módulo: [[_Magia]] · Clasificaciones: [[Colores-del-Alma]] · [[Rangos-C-a-SSS]]
-
 # {{title}}
 
 ## Resumen
@@ -30,22 +27,22 @@ tags: [contexto, magia, alma, poder]
   > [!info] El color influye pero no determina: un alma de otro color PUEDE
   > desarrollarlo, con mayor dificultad o distinta expresión.
 - **Rango típico** (orientativo, desde qué nivel aparece): 
-- **¿Requiere ensoñación?** (→ [[Hierba-Ensoñacion]]): 
-- **Estado necesario** (¿Despertado basta o requiere ser Sintiente? → [[Despertados-y-Sintientes]]): 
+- **¿Requiere ensoñación?**:
+- **Estado necesario** (¿Despertado basta o requiere ser Sintiente?): 
 
 ## Costes y límites duros
 *(OBLIGATORIO — un poder sin coste declarado no es magia dura)*
 - **Coste de uso** (físico / mental / anímico): 
 - **Límites** (qué NO puede hacer, cuánto dura, con qué frecuencia): 
-- **Riesgos** (adicción, daño, locura… → [[_Costes-y-Riesgos]]): 
+- **Riesgos** (adicción, daño, locura… →): 
 - **Contramedidas / debilidades:** 
 
 ## Manifestaciones conocidas
-- **Personajes que lo usan** (→ Personajes): [[]]
+- **Personajes que lo usan** (→ Personajes): 
 - **Variantes observadas:** 
 
 ## Apariciones en la saga
-- [[]]
+- 
 
 ## Notas de continuidad
 > [!warning] Consistencia: 

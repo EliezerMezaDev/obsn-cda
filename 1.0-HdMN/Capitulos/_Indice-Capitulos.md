@@ -4,7 +4,7 @@ alcance: libro
 libro: L1-HdMN
 nombre: "Índice de Capítulos — HdMN"
 estado: borrador
-tags: [moc, L1-HdMN, capitulos]
+tags: [capitulo]
 ---
 
 > [!nav] Navegación

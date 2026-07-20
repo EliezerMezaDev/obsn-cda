@@ -37,6 +37,6 @@ WHERE tipo = "personaje-general"
 ## Poderes sin coste declarado (revisar — la magia debe ser dura)
 ```dataview
 LIST
-FROM #poder
-WHERE estado = "blank"
+FROM #magia
+WHERE subtipo = "poder" AND estado = "blank"
 ```

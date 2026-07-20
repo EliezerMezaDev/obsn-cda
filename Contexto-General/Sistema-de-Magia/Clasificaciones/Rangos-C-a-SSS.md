@@ -6,11 +6,8 @@ libro: saga
 nombre: "Rangos (C a SSS)"
 aliases: [Rangos, sistema de rangos]
 estado: borrador
-tags: [contexto, magia, alma, clasificacion]
+tags: [magia]
 ---
-
-> [!nav] Navegación
-> Módulo: [[_Magia]] · Contexto: [[Contexto-General]]
 
 # Rangos (C a SSS)
 
@@ -22,17 +19,24 @@ entre sí, buscando medir la capacidad en sí misma en lugar de por hechos puntu
 ## Definición y naturaleza
 - **¿Objetivo o interpretativo?** **Constructo cultural** (opinable). Distintos
   grupos podrían rankear distinto. No es ley del mundo, a diferencia de los
-  [[Colores-del-Alma]].
+  Colores-del-Alma.
 
 ## La escala
-De menor a mayor: **C · B · A · S · SS · SSS**
-> [!todo] Rellenar: qué define cada rango, criterios, quién los asigna.
+De menor a mayor: **D · C · B · A · S · SS · SSS**
+
+| Estado            | Descripción                                                            |
+| ----------------- | ---------------------------------------------------------------------- |
+| [[Rango-D]]     |  |
+| [[Rango-C]]     |  |
+| [[Rango-B]]     |  |
+| [[Rango-A]]     |  |
+| [[Rango-S]]     |  |
+| [[Rango-SS]]     |  |
+| [[Rango-SSS]]     |  |
 
 ## Reglas y funcionamiento
 > [!todo] Rellenar: cómo se estima el rango de alguien, si puede cambiar.
 
-## Relaciones con otros conceptos del Alma
-- [[Colores-del-Alma]] · [[Despertados-y-Sintientes]]
 
 ## Notas de continuidad
 > [!warning] Consistencia: 

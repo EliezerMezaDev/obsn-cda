@@ -2,8 +2,8 @@
 tipo: relacion-encubierta
 modulo: politica
 libro: saga
-actor_a: "[[]]"        # nombre_base del primer actor (orden alfabético)
-actor_b: "[[]]"        # nombre_base del segundo actor
+actor_a: ""        # nombre_base del primer actor (orden alfabético)
+actor_b: ""        # nombre_base del segundo actor
 naturaleza_actual:     # alianza | enemistad | rivalidad | tregua | infiltracion | doble-juego | tutela | guerra-encubierta
 estabilidad:           # estable | tensa | volatil | rota | latente
 relevancia_saga:       # central | secundaria | mencion
@@ -11,19 +11,16 @@ estado: blank
 tags: [contexto, politica, relacion]
 ---
 
-> [!nav] Navegación
-> Módulo: [[_Politica]] · Actores: [[]] ↔ [[]]
-
 # {{title}}
 
 *(Vínculo entre los dos actores. Esta nota describe la RELACIÓN, no a los
 actores; los datos de cada actor viven en su ficha propia.)*
 
-- **Actor A:** [[]]
-- **Actor B:** [[]]
+- **Actor A:** 
+- **Actor B:** 
 - **Naturaleza actual:** 
 - **Estabilidad:** 
-- **Origen del vínculo** (→ Historia): [[]]
+- **Origen del vínculo** (→ Historia): 
 
 ## Resumen
 > [!todo] Rellenar
@@ -38,8 +35,8 @@ actores; los datos de cada actor viven en su ficha propia.)*
 
 ## Dobles juegos y capas ocultas
 - **Lo que cada parte oculta a la otra:** 
-- **Terceros implicados** (otros actores que influyen → Política): [[]]
-- **Agentes dobles / intermediarios** (→ Personajes): [[]]
+- **Terceros implicados** (otros actores que influyen → Política): 
+- **Agentes dobles / intermediarios** (→ Personajes): 
 
 ## Historia del vínculo
 *(cronología de la relación; enlazar a eventos y a partes de capítulo)*
@@ -52,13 +49,13 @@ actores; los datos de cada actor viven en su ficha propia.)*
 
 ## Vínculo con el Alma
 *(si el sistema de magia media en esta relación; si no, dejar blank)*
-> [!todo] Rellenar solo si aplica → [[_Magia]]
+> [!todo] Rellenar solo si aplica
 
 ## Personajes clave en esta relación
-- *(quiénes la encarnan, negocian o sabotean)* → [[]]
+- *(quiénes la encarnan, negocian o sabotean)* → 
 
 ## Apariciones en la saga
-- *(capítulos/partes donde la relación se manifiesta)* → [[]]
+- *(capítulos/partes donde la relación se manifiesta)* → 
 
 ## Notas de continuidad
 > [!warning] Consistencia: 

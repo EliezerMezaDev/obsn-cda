@@ -4,7 +4,7 @@ alcance: libro
 libro: L1-HdMN
 nombre: "Hijo de la Media Noche"
 estado: borrador
-tags: [moc, L1-HdMN]
+tags: [moc]
 ---
 
 > [!nav] Navegación
@@ -22,8 +22,6 @@ tags: [moc, L1-HdMN]
 ### Eventos y tramas del libro
 - 
 
-## Enlaces cruzados
-- Tiempo → [[_Calendario-y-Tiempo]]
 
 ## Pendientes
 > [!todo] Crear capítulos y fichas de personaje del libro.

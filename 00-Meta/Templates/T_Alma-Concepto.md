@@ -9,9 +9,6 @@ estado: blank
 tags: [contexto, magia, alma]
 ---
 
-> [!nav] Navegación
-> Módulo: [[_Magia]] · Contexto: [[Contexto-General]]
-
 # {{title}}
 
 ## Resumen
@@ -19,7 +16,7 @@ tags: [contexto, magia, alma]
 
 ## Definición y naturaleza
 - **Qué es:** 
-- **Dónde encaja en el sistema** (relación con Cuerpo/Mente/Alma → [[Triangulo-del-Ser]]): 
+- **Dónde encaja en el sistema** (relación con Cuerpo/Mente/Alma): 
 - **¿Objetivo o interpretativo?** (ley del mundo vs. constructo cultural): 
 
 ## Reglas y funcionamiento
@@ -29,20 +26,20 @@ tags: [contexto, magia, alma]
 - **Requisitos para acceder:** 
 
 ## Costes y riesgos
-*(si el concepto implica uso de poder; si no, dejar blank → [[_Costes-y-Riesgos]])*
+*(si el concepto implica uso de poder; si no, dejar blank)*
 - 
 
 ## Relaciones con otros conceptos del Alma
-- [[]]
+- 
 
 ## Manifestación en el mundo
-- **Geografía asociada** (→ Geografía): [[]]
-- **Criaturas / entes** (→ Zoología): [[]]
-- **Facciones que lo estudian o explotan** (→ Política): [[]]
-- **Personajes ejemplo** (→ Personajes): [[]]
+- **Geografía asociada** (→ Geografía): 
+- **Criaturas / entes** (→ Zoología): 
+- **Facciones que lo estudian o explotan** (→ Política): 
+- **Personajes ejemplo** (→ Personajes): 
 
 ## Apariciones en la saga
-- [[]]
+- 
 
 ## Notas de continuidad
 > [!warning] Consistencia: 

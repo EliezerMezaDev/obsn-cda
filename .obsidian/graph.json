@@ -8,44 +8,79 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "[\"tipo\":\"contexto\"]",
+      "query": "tag:#geografia",
       "color": {
         "a": 1,
-        "rgb": 11032055
+        "rgb": 8279264
       }
     },
     {
-      "query": "[\"tipo\":\"personaje-general\"] or [\"tipo\":\"personaje-libro\"]",
+      "query": "tag:#historia",
       "color": {
         "a": 1,
-        "rgb": 15381256
+        "rgb": 15738920
       }
     },
     {
-      "query": "[\"tipo\":\"capitulo\"] or [\"tipo\":\"capitulo-parte\"]",
+      "query": "tag:#politica",
       "color": {
         "a": 1,
-        "rgb": 2278750
+        "rgb": 15186195
       }
     },
     {
-      "query": "[\"tipo\":\"moc\"]",
+      "query": "tag:#magia",
       "color": {
         "a": 1,
-        "rgb": 3552822
+        "rgb": 10233776
+      }
+    },
+    {
+      "query": "tag:#zoologia",
+      "color": {
+        "a": 1,
+        "rgb": 1622842
+      }
+    },
+    {
+      "query": "tag:#personaje",
+      "color": {
+        "a": 1,
+        "rgb": 15098112
+      }
+    },
+    {
+      "query": "tag:#capitulo",
+      "color": {
+        "a": 1,
+        "rgb": 3365063
+      }
+    },
+    {
+      "query": "tag:#parte",
+      "color": {
+        "a": 1,
+        "rgb": 1346775
+      }
+    },
+    {
+      "query": "tag:#contrato",
+      "color": {
+        "a": 1,
+        "rgb": 9035297
       }
     }
   ],
   "collapse-display": true,
   "showArrow": true,
   "textFadeMultiplier": 0.3,
-  "nodeSizeMultiplier": 1,
-  "lineSizeMultiplier": 1,
-  "collapse-forces": false,
-  "centerStrength": 0.21875,
-  "repelStrength": 12.0833333333333,
+  "nodeSizeMultiplier": 0.865625,
+  "lineSizeMultiplier": 0.7125,
+  "collapse-forces": true,
+  "centerStrength": 0.140625,
+  "repelStrength": 13.8541666666667,
   "linkStrength": 1,
-  "linkDistance": 150,
-  "scale": 0.7132754626224377,
-  "close": false
+  "linkDistance": 30,
+  "scale": 0.5087618855792058,
+  "close": true
 }

@@ -5,7 +5,7 @@ modulo: geografia
 libro: saga
 nombre: "Geografía"
 estado: borrador
-tags: [moc, geografia]
+tags: [geografia]
 ---
 
 > [!nav] Navegación
@@ -29,11 +29,7 @@ tags: [moc, geografia]
 ### Naciones y territorios
 - *(las entidades políticas viven en [[_Politica]]; aquí solo su territorio)*
 ### Localizaciones puntuales
-- 
-
-## Enlaces cruzados
-- Fauna → [[_Zoologia]] · Política → [[_Politica]] · Historia → [[_Historia]]
-- Velos del Alma → [[El-Velo]]
+- [[Pueblo-Azulette]]
 
 ## Pendientes
 > [!todo] Notas por crear: continentes, la ciudad de HdMN, zonas de velo débil.

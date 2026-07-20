@@ -9,7 +9,7 @@ tags: [moc]
 ---
 
 > [!nav] Navegación
-> Raíz: [[Contexto-General]] · (ajustar según el alcance)
+> Raíz: Contexto-General · (ajustar según el alcance)
 
 # {{title}}
 
@@ -25,7 +25,7 @@ y hacia otros módulos. Para MOCs puros (personajes, libro), borrar esta secció
 
 ## Entradas
 *(el índice: lista enlazada de las notas de este ámbito. Agrupar según convenga.)*
-- [[]]
+- 
 
 ## Enlaces cruzados
 *(a otros módulos / personajes relevantes → flow wikipedia)*

@@ -7,21 +7,17 @@ pov: ""                # personaje POV (nombre_base) → clave para rastrear hil
 estado: blank          # blank | borrador | revision | final
 # --- Tiempo y lugar de la escena ---
 cronologia:            # presente | flashback | recuerdo | vision | sueño | analepsis-futura
-fecha: ""              # fecha en la escena (ver [[_Calendario-y-Tiempo]]), ej. "12 Suqué 345 N.E."
+fecha: ""              # fecha en la escena (ver _Calendario-y-Tiempo), ej. "12 Suqué 345 N.E."
 hora: ""               # momento del día (ej. "amanecer", "14:00")
 ubicacion: ""          # dónde transcurre (→ Geografía)
 tags: [parte, L1-HdMN]
 ---
 
-> [!nav] Navegación
-> Capítulo: [[Cap-XX]]
-> ← [[Cap-XX-Parte-YY]] · [[Cap-XX-Parte-YY]] →
-
 # Cap. {capitulo} · Parte {parte}
 
 > [!info] Cabecera de escena
-> **POV:** [[]] · **Cronología:** presente / flashback
-> **Cuándo:** {fecha}, {hora} · **Dónde:** [[]]
+> **POV:**  · **Cronología:** presente / flashback
+> **Cuándo:** {fecha}, {hora} · **Dónde:** 
 
 ## Contexto de la escena
 *(solo si es necesario situarla: qué pasó justo antes, estado emocional, qué
@@ -29,10 +25,10 @@ sabe/ignora el POV en este punto. Ayuda a mantener continuidad.)*
 > [!todo] Rellenar solo si aplica
 
 ## Aparecen en esta parte
-- **Personajes** (→ Personajes): [[]]
-- **Lugares** (→ Geografía): [[]]
-- **Criaturas / entes** (→ Zoología): [[]]
-- **Elementos del Alma** (→ Sistema de Magia): [[]]
+- **Personajes** (→ Personajes): 
+- **Lugares** (→ Geografía): 
+- **Criaturas / entes** (→ Zoología): 
+- **Elementos del Alma** (→ Sistema de Magia): 
 
 ## Manuscrito
 *(la prosa la escribes TÚ. Claude no redacta aquí.)*

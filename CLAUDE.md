@@ -72,6 +72,8 @@ claves técnicas de YAML que ya están definidas en este documento.
         _Historia.md          → entrada general (cronología) + MOC
         _Calendario-y-Tiempo.md → nota canónica del sistema de tiempo (A.E./N.E., 13 meses)
         [Evento].md           → entrada específica (un evento)
+      Contratos/
+        [Nombre].md          → un contrato: cruza persona-criatura (T_Contrato)
     Personajes/            → índice + fichas GENERALES (transversales)
       _MOC-Personajes.md
       [Nombre]/[Nombre]-General.md
@@ -189,6 +191,8 @@ Claude usa SOLO estos templates y no inventa nombres nuevos sin pedírmelo:
                                    velo, sustancia)
     T_Poder.md                  → una habilidad/poder concreto, con costes y
                                    límites obligatorios
+    T_Contrato.md               → un contrato: cruza persona-criatura que enlaza
+                                   un personaje con una criatura (Contratos/)
     T_Capitulo.md               → nota-índice de un capítulo (contenedor + resumen)
     T_Capitulo-Parte.md         → una parte de capítulo (unidad real de contenido)
     T_MOC.md                    → índice / entrada general de módulo o libro
@@ -252,7 +256,7 @@ borra. Campos base:
 
     ---
     tipo: [contexto|personaje-general|personaje-libro|capitulo|capitulo-parte|
-           relacion-encubierta|moc]
+           relacion-encubierta|contrato|moc]
     modulo: [geografia|zoologia|magia|politica|historia]   # SOLO si tipo=contexto
     subtipo: [...]           # eje secundario según el template (ver abajo)
     estado: [blank|borrador|revision|final]                # madurez editorial de la nota

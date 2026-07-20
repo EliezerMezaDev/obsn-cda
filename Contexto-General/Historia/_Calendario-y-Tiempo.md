@@ -5,11 +5,8 @@ libro: saga
 nombre: "Calendario y Tiempo"
 aliases: [Calendario, Sistema de Tiempo, A.E./N.E.]
 estado: borrador
-tags: [contexto, historia, calendario, cosmologia]
+tags: [historia]
 ---
-
-> [!nav] Navegación
-> Módulo: [[_Historia]] · Contexto: [[Contexto-General]]
 
 # Calendario y Tiempo en el mundo de CdA
 
@@ -172,9 +169,9 @@ Formato recomendado para el campo `fecha_abs`:
 
 | Evento | Fecha absoluta | Fecha conceptual | Nota |
 |---|---|---|---|
-| Inicio de la Gran Guerra | 1652 (antiguo) / ~18 A.E. | — | [[Gran Guerra]] |
-| Fin de la guerra · Tratado de Constantinopla | año 1 N.E. (antiguo 1669) | — | Punto cero N.E. · [[Tratado de Constantinopla]] |
-| La Llegada | 338 N.E. | La Llegada (LL+0) | Ancla del reloj conceptual · [[La Llegada]] |
+| Inicio de la Gran Guerra | 1652 (antiguo) / ~18 A.E. | — | Gran Guerra |
+| Fin de la guerra · Tratado de Constantinopla | año 1 N.E. (antiguo 1669) | — | Punto cero N.E. · Tratado de Constantinopla |
+| La Llegada | 338 N.E. | La Llegada (LL+0) | Ancla del reloj conceptual · La Llegada |
 | Inicio de *HdMN* | 345 N.E. | LL+7 | 7 años tras La Llegada |
 
 > [!warning] Consistencia

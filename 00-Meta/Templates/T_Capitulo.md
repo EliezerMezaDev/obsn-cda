@@ -8,11 +8,6 @@ partes_total:          # nº de partes que lo componen
 tags: [capitulo, L1-HdMN]
 ---
 
-> [!nav] Navegación
-> Índice: [[_Indice-Capitulos]]
-> ← [[Cap-XX]] · [[Cap-XX]] →
-> [!todo] Rellenar navegación: capítulo anterior y siguiente
-
 # Capítulo {numero} — {titulo}
 
 ## Sinopsis
@@ -24,13 +19,13 @@ tags: [capitulo, L1-HdMN]
 
 | # | Parte | POV | Ubicación | Cronología |
 |---|---|---|---|---|
-| 1 | [[Cap-XX-Parte-01]] |  |  | presente / flashback |
-| 2 | [[Cap-XX-Parte-02]] |  |  |  |
-| 3 | [[Cap-XX-Parte-03]] |  |  |  |
+| 1 | Cap-XX-Parte-01 |  |  | presente / flashback |
+| 2 | Cap-XX-Parte-02 |  |  |  |
+| 3 | Cap-XX-Parte-03 |  |  |  |
 
 ## Personajes en el capítulo
 *(quiénes aparecen, a través de todas las partes → Personajes)*
-- [[]]
+- 
 
 ## Hilos de trama
 *(qué arcos/tramas avanza este capítulo)*

@@ -6,7 +6,7 @@ nombre: "{{title}}"
 aliases: []
 escala:                # era | periodo | evento | suceso
 # --- Reloj absoluto (mundo) ---
-fecha_abs: ""          # ej. "1652", "1 N.E.", "150 A.E."  (ver [[_Calendario-y-Tiempo]])
+fecha_abs: ""          # ej. "1652", "1 N.E.", "150 A.E."  (ver _Calendario-y-Tiempo)
 sistema_abs:           # pre-guerra | A.E. | N.E.
 # --- Reloj conceptual (saga, ancla en La Llegada = año 338 N.E.) ---
 fecha_conceptual: ""   # ej. "La Llegada", "LL+7", "LL-3"  (vacío si no toca la saga)
@@ -17,9 +17,6 @@ estado: blank
 tags: [contexto, historia]
 ---
 
-> [!nav] Navegación
-> Módulo: [[_Historia]] · Contexto: [[Contexto-General]] · Tiempo: [[_Calendario-y-Tiempo]]
-
 # {{title}}
 
 **Referencia visual:** ![[assets/{{title}}.png]]
@@ -27,11 +24,11 @@ tags: [contexto, historia]
 
 - **Escala:** era | periodo | evento | suceso
 - **Fecha absoluta:** 
-  > [!info] Formato: `DD Mes AAAA N.E./A.E.` (ej. "14 Suqué 152 N.E."). Ver [[_Calendario-y-Tiempo]].
+  > [!info] Formato: `DD Mes AAAA N.E./A.E.` (ej. "14 Suqué 152 N.E."). Ver _Calendario-y-Tiempo.
 - **Sistema:** pre-guerra | A.E. | N.E.
 - **Fecha conceptual** (respecto a La Llegada): 
 - **Ámbito:** mundial | continental | nacional | regional | local
-- **Lugar** (→ Geografía): [[]]
+- **Lugar** (→ Geografía): 
 - **Relevancia en la saga:** 
 
 ## Resumen
@@ -40,25 +37,25 @@ tags: [contexto, historia]
 ## Contexto previo
 - **Situación antes del evento:** 
 - **Causas / detonantes:** 
-- **Eventos que lo preceden** (→ Historia): [[]]
+- **Eventos que lo preceden** (→ Historia): 
 
 ## Desarrollo
 *(qué ocurrió; para eras/periodos, hitos internos en orden)*
 - 
 
 ## Actores implicados
-- **Facciones / naciones / agencias** (→ Política): [[]]
-- **Personajes clave** (→ Personajes): [[]]
-- **Criaturas o entes involucrados** (→ Zoología): [[]]
+- **Facciones / naciones / agencias** (→ Política): 
+- **Personajes clave** (→ Personajes): 
+- **Criaturas o entes involucrados** (→ Zoología): 
 
 ## Vínculo con el Alma
 *(si el sistema de magia interviene; si no, dejar blank)*
-> [!todo] Rellenar solo si aplica → [[_Magia]]
+> [!todo] Rellenar solo si aplica
 
 ## Consecuencias
 - **Cambios inmediatos:** 
 - **Consecuencias a largo plazo:** 
-- **Eventos que desencadena** (→ Historia): [[]]
+- **Eventos que desencadena** (→ Historia): 
 - **Estado del mundo tras el evento:** 
 
 ## Legado y memoria
@@ -73,7 +70,7 @@ tags: [contexto, historia]
 
 ## Apariciones en la saga
 *(capítulos/partes donde se narra, recuerda o menciona)*
-- [[]]
+- 
 
 ## Notas de continuidad
 > [!warning] Consistencia: 
